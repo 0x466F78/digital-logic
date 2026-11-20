@@ -1,6 +1,6 @@
 # Digital Logic
 
-Implementasi rangkaian logika digital, mulai dari **Logic Gates**, **Combinational Circuits**, hingga **Sequential Circuits**. 
+Implementasi rangkaian digital, mulai dari **Logic Gates**, **Combinational Circuits**, hingga **Sequential Circuits**. 
 
 Setiap materi disediakan dalam dua format:
 - **Logisim** (`.circ`) — Untuk simulasi visual.
