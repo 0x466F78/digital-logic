@@ -28,4 +28,3 @@ Kumpulan implementasi rangkaian digital menggunakan **Logisim-Evolution 5.0.0** 
 | [Logisim-Evolution](https://github.com/logisim-evolution/logisim-evolution) | Merancang dan menyimulasikan rangkaian secara visual. | `.circ` |
 | [EDA Playground](https://www.edaplayground.com/) | Menjalankan dan memverifikasi Verilog dengan waveform viewer. | `.v` |
 | [DigitalJS](https://digitaljs.tilk.eu/) | Simulasi visual rangkaian berbasis netlist hasil sintesis Yosys. | `.v` |
-| [Netlistsvg](https://neilturley.dev/netlistsvg/) | Mengubah netlist JSON hasil sintesis Yosys menjadi skematik SVG. | `.json` |
